@@ -10,4 +10,4 @@ The configuration file can be found in `dist/config.js` - alternatively the Type
 ### Disk Adapter
 | Configuration Option     | Description                                                      |
 | :-                       | :-                                                               |
-| `songs_directory`        | The directory the application should attempt to resolve songs in |
+| `songs_directory`        | The directory the application should attempt to resolve songs in(this should not have a trailing slash |
