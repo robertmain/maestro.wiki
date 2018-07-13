@@ -7,6 +7,6 @@ The configuration file can be found in `dist/config.js` - alternatively the Type
 ## Adapter Configuration
 
 ### Disk Adapter
-| Configuration Option     | Description                                                      |
-| :-                       | :-                                                               |
-| `songs_directory`        | The directory the application should attempt to resolve songs in(this should not have a trailing slash) |
+| Configuration Option            | Description |
+| :-                              | :-          |
+| `adapters.disk.songs_directory` | The directory the application should attempt to resolve songs in(this should not have a trailing slash) |
